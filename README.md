@@ -1,1 +1,1 @@
-# C#Mantiksal
+A small C# application that computes taxes based on user‑provided financial data, featuring a straightforward popup interface for input and results. It demonstrates basic .NET concepts such as form handling, simple arithmetic operations, and data validation. The project is organized for easy compilation and serves as a quick reference for implementing tax‑calculation logic in Windows desktop environments.
